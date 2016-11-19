@@ -63,12 +63,12 @@
 
 ## Методы системы
 
-* [Алгоритм хеширования](https://bitbucket.org/andrey_kuprikov/carsharing-exchange/wiki/Алгоритм хеширования)
-* [Регистрация участника](https://bitbucket.org/andrey_kuprikov/carsharing-exchange/wiki/Регистрация участника)
-* [Список участников системы](https://bitbucket.org/andrey_kuprikov/carsharing-exchange/wiki/Список участников системы)
-* [Описание модели факта нарушения](https://bitbucket.org/andrey_kuprikov/carsharing-exchange/wiki/Описание модели факта нарушения)
-* [Регистрация факта нарушения](https://bitbucket.org/andrey_kuprikov/carsharing-exchange/wiki/Регистрация факта нарушения)
-* [Список нарушений](https://bitbucket.org/andrey_kuprikov/carsharing-exchange/wiki/Список нарушений)
+* [Алгоритм хеширования](https://github.com/YouDrive/carsharing-exchange/wiki/Алгоритм-хеширования)
+* [Регистрация участника](https://github.com/YouDrive/carsharing-exchange/wiki/Регистрация-участника)
+* [Список участников системы](https://github.com/YouDrive/carsharing-exchange/wiki/Список-участников-системы)
+* [Описание модели факта нарушения](https://github.com/YouDrive/carsharing-exchange/wiki/Описание-модели-факта-нарушения)
+* [Регистрация факта нарушения](https://github.com/YouDrive/carsharing-exchange/wiki/Регистрация-факта-нарушения)
+* [Список нарушений](https://github.com/YouDrive/carsharing-exchange/wiki/Список-нарушений)
 
 
 
